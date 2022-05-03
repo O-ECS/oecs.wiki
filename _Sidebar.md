@@ -1,8 +1,8 @@
-Deutsch
+# Deutsch
 * Installation
 * Funktionen
 * Beispiel eines Vorgehens
 * Mitwirkung und Beteiligung
 
-English
+# English 
 coming soon
